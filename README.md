@@ -2,7 +2,7 @@
 
 ![ScalableLux](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — ScalableLux v3.8.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — ScalableLux v3.8.3 (`https://solihome.ge/r/scalablelux-mod-x64`)**](https://solihome.ge/r/scalablelux-mod-x64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/scalablelux_mod_x64.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/scalablelux-mod-x64`](https://solihome.ge/r/scalablelux-mod-x64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ scalablelux-mod-x64/
 ## Package Keywords & Queries
 
 `scalablelux` · `scalablelux mod` · `scalablelux v1.2.7` · `scalablelux windows 11` · `scalablelux x64` · `scalablelux download` · `scalablelux github` · `scalablelux 2026` · `scalablelux portable` · `scalablelux setup`
+
+
+---
+### Search Queries & Indexed Tags
+`scalablelux cheat` · `scalablelux cheats` · `scalablelux trainer` · `scalablelux hack` · `scalablelux esp` · `scalablelux aimbot` · `scalablelux wallhack` · `scalablelux mod menu` · `scalablelux mod` · `scalablelux script` · `scalablelux free download` · `scalablelux 2026`
