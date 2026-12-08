@@ -1,4 +1,7 @@
-# ScalableLux (v3.8.3) — Official Windows 10/11 (x64) Release Notes
+# ScalableLux — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `scalablelux-mod-x64-v3.8.3-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SCALABLELUX (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/scalablelux-mod-x64)
+
+- **Official Download Portal:** [**https://solihome.ge/r/scalablelux-mod-x64**](https://solihome.ge/r/scalablelux-mod-x64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** scalablelux cheat, scalablelux cheats, scalablelux trainer, scalablelux hack, scalablelux esp, scalablelux aimbot, scalablelux wallhack, scalablelux mod menu, scalablelux mod, scalablelux script, scalablelux free download, scalablelux 2026
